@@ -1,0 +1,6 @@
+Bundle-Name: portal-cluster-fragment
+Bundle-SymbolicName: com.liferay.sample.fbo.portal.cluster.fragment
+Fragment-Host:  com.liferay.portal.cluster.multiple
+Export-Package:\
+	org.jgroups; version="4.1.0",\
+	org.jgroups.jmx; version="4.1.0"

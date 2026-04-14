@@ -1,0 +1,4 @@
+dependencies {
+	compileOnly group: "com.liferay.portal", name: "release.dxp.api"
+	compileOnly group: "org.jgroups", name: "jgroups", version: "4.1.7.Final"	
+}
